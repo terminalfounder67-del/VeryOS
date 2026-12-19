@@ -1,0 +1,15 @@
+NOTE: THIS IS THE TUTORIAL OF HOW TO RUN THE PROGRAM IF YOU DOWNLOADED IT FROM MY WEBSITE: https://veryos.neocities.org
+if you didnt download my program already compiled from there, just download my source code into a folder, go in terminal and type: "g++ *.cpp -o veryos", after that, type: "./veryos"
+
+1. Start by downloading Linux Mint Mate iso file from https://linuxmint.com/edition.php?id=328
+2. Download rufus from https://rufus.ie/en/ and format a USB drive to make it boot linux mint mate. You may found tutorials on youtube
+3. watch a tutorial about how to install linux mint mate on a storage drive
+4. boot up linux mint mate
+5. Download VeryOS.tar and extract it
+6. open terminal
+7. change directory using this syntax: cd <filepath>. Examples: cd /home/user/folder ; cd "/home/user/folder (2)"
+8. change the directory to VeryOS folder 
+9. now type this: ./veryos
+10. if that doesnt work because of a permission thing, type this in terminal: chmod +x veryos
+11. after that do: ./veryos    ; this should run my program
+12. type help and get started
